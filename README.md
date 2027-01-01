@@ -58,6 +58,20 @@ git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
 git push -u origin main
 ```
 
+## Deploy to GitHub Pages
+
+A ready-to-use GitHub Actions workflow is included at **`.github/workflows/deploy.yml`**.
+
+> **Why GitHub Pages shows a blank white page if set to "Deploy from a branch":** Vite apps must be compiled into the `dist/` folder before serving. If GitHub Pages serves the raw repository root instead of `dist/`, the browser tries to load `/src/main.tsx` directly and shows a blank page.
+
+To deploy properly:
+
+1. Push your code (including `.github/workflows/deploy.yml`) to the `main` branch on GitHub.
+2. Open your repository on GitHub and go to **Settings → Pages**.
+3. Under **Build and deployment → Source**, select **GitHub Actions** (not "Deploy from a branch").
+4. Open the **Actions** tab and wait for **Deploy to GitHub Pages** to turn green.
+5. Visit the published URL shown under **Settings → Pages**.
+
 ## Deploy to Cloudflare Pages or Netlify
 
 This app is a static front end using `HashRouter`, so deep links work out of the box with no server configuration.
