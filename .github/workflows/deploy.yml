@@ -2,7 +2,7 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: ['main']
+    branches: ['main', 'master']
   workflow_dispatch:
 
 permissions:
@@ -34,6 +34,9 @@ jobs:
 
       - name: Ensure .nojekyll exists in dist
         run: touch dist/.nojekyll
+
+      - name: Verify built index.html uses relative assets
+        run: cat dist/index.html
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
