@@ -1,0 +1,6 @@
+{
+  "name": "Blue Heaven — Hair Accessories",
+  "description": "Elegant hair clips, claw clips, silk scrunchies, headbands, hair ties, and bridal hair accessories from Blue Heaven.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
